@@ -1,0 +1,2459 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+public/
+  getmax-panel.png
+  image.png
+  logo.svg
+  purple name logo.svg
+src/
+  assets/
+    purple name logo.svg
+  components/
+    landingpage/
+      Footer.jsx
+      Products.jsx
+    ui/
+      card-9.jsx
+      Threads.css
+      Threads.jsx
+      timeline.jsx
+      zoom-parallax.jsx
+  lib/
+    utils.js
+  pages/
+    LandingPage.jsx
+    Products.jsx
+    ProjectDetail.jsx
+  App.jsx
+  index.css
+  main.jsx
+.gitignore
+eslint.config.js
+index.html
+package.json
+postcss.config.js
+README.md
+tailwind.config.js
+vercel.json
+vite.config.js
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="public/logo.svg">
+<svg width="343" height="344" viewBox="0 0 343 344" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="-0.00012207" y="0.515991" width="343" height="343" rx="46.9863" fill="#5932EA"/>
+<path d="M84.0296 241.227C93.2997 241.227 100.815 233.647 100.815 224.296C100.815 214.945 93.2997 207.365 84.0296 207.365C74.7595 207.365 67.2446 214.945 67.2446 224.296C67.2446 233.647 74.7595 241.227 84.0296 241.227Z" fill="white"/>
+<path d="M109.226 249.264L276.027 278.893L208.467 65.1394L89.5034 189.794L111.953 211.804L194.41 125.668L229.868 238.47L114.471 218.153L109.226 249.264Z" fill="white"/>
+</svg>
+</file>
+
+<file path="public/purple name logo.svg">
+<svg width="1342" height="345" viewBox="0 0 1342 345" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M416.137 156.975H270.865C272.016 172.165 277.647 184.335 287.784 193.535C297.897 202.735 310.335 207.335 325.049 207.335C346.209 207.335 361.163 198.495 369.91 180.766H412.351C406.599 198.255 396.175 212.558 381.125 223.723C366.052 234.887 347.359 240.446 325.049 240.446C306.884 240.446 290.588 236.373 276.21 228.203C261.831 220.033 250.544 208.533 242.396 193.703C234.224 178.873 230.15 161.671 230.15 142.121C230.15 122.571 234.128 105.369 242.06 90.5385C249.993 75.7083 261.16 64.2562 275.538 56.2062C289.917 48.1562 306.428 44.1312 325.049 44.1312C343.669 44.1312 358.982 48.0364 373.025 55.8708C387.044 63.6812 397.996 74.6781 405.808 88.8135C413.621 102.949 417.551 119.241 417.551 137.641C417.551 144.78 417.096 151.225 416.161 156.951L416.137 156.975ZM376.452 125.23C376.212 110.735 371.036 99.1396 360.923 90.3948C350.786 81.65 338.253 77.2896 323.299 77.2896C309.712 77.2896 298.113 81.6021 288.455 90.2271C278.798 98.8521 273.046 110.52 271.201 125.254H376.452V125.23Z" fill="#5932EA"/>
+<path d="M502.076 79.35V184.575C502.076 191.715 503.753 196.818 507.084 199.932C510.415 203.047 516.119 204.58 524.171 204.58H548.327V237.355H517.269C499.56 237.355 485.972 233.21 476.554 224.945C467.112 216.655 462.415 203.215 462.415 184.575V79.35H439.984V47.2698H462.415V0H502.1V47.2698H548.351V79.35H502.1H502.076Z" fill="#5932EA"/>
+<path d="M854.926 53.475C866.765 59.6802 876.087 68.8802 882.869 81.075C889.65 93.2698 893.053 107.98 893.053 125.23V237.355H854.063V131.1C854.063 114.09 849.798 101.032 841.29 91.9521C832.783 82.8719 821.16 78.3198 806.446 78.3198C791.732 78.3198 780.038 82.8719 771.411 91.9521C762.783 101.032 758.47 114.09 758.47 131.1V237.355H719.48V131.1C719.48 114.09 715.214 101.032 706.707 91.9521C698.2 82.8719 686.577 78.3198 671.863 78.3198C657.149 78.3198 645.454 82.8719 636.827 91.9521C628.2 101.032 623.886 114.09 623.886 131.1V237.355H584.537V47.2698H623.886V69C630.333 61.1896 638.505 55.0802 648.378 50.7198C658.275 46.3594 668.843 44.1552 680.131 44.1552C695.324 44.1552 708.888 47.3656 720.846 53.8104C732.804 60.2552 742.006 69.575 748.453 81.7458C754.204 70.2458 763.167 61.0937 775.365 54.3135C787.563 47.5333 800.671 44.1312 814.714 44.1312C829.668 44.1312 843.064 47.2458 854.926 53.451V53.475Z" fill="#5932EA"/>
+<path d="M1278.91 141.115L1340.33 237.379H1295.8L1254.73 172.859L1216.07 237.379H1175L1236.42 143.894L1175 47.2938H1219.52L1260.6 111.814L1299.25 47.2938H1340.33L1278.91 141.139V141.115Z" fill="#5932EA"/>
+<path d="M934.99 201.657C945.592 201.657 954.186 193.065 954.186 182.467C954.186 171.868 945.592 163.276 934.99 163.276C924.391 163.276 915.795 171.868 915.795 182.467C915.795 193.065 924.391 201.657 934.99 201.657Z" fill="#5932EA"/>
+<path d="M191.307 55.2719C203.643 55.2719 213.642 45.2748 213.642 32.9427C213.642 20.6106 203.643 10.6135 191.307 10.6135C178.972 10.6135 168.973 20.6106 168.973 32.9427C168.973 45.2748 178.972 55.2719 191.307 55.2719Z" fill="#5932EA"/>
+<path d="M191.929 311.171H18.5957V343.491H191.929V311.171Z" fill="#5932EA"/>
+<path d="M191.28 246.747H148.863V289.153H191.28V246.747Z" fill="#5932EA"/>
+<path d="M105.059 33.6854C47.0419 33.6854 0 80.7156 0 138.719C0 196.722 47.0419 243.752 105.059 243.752C163.077 243.752 210.119 196.722 210.119 138.719C210.119 80.7156 163.077 33.6854 105.059 33.6854ZM105.371 208.869C67.0281 208.869 35.9225 177.795 35.9225 139.438C35.9225 101.08 67.0041 70.0063 105.371 70.0063C143.738 70.0063 174.819 101.08 174.819 139.438C174.819 177.795 143.738 208.869 105.371 208.869Z" fill="#5932EA"/>
+<path d="M963.94 210.738L1154.43 244.423L1077.29 2.34796L941.438 143.439L967.007 168.307L1061.16 70.8208L1101.69 198.615L969.931 175.567L963.94 210.738Z" fill="#5932EA"/>
+</svg>
+</file>
+
+<file path="src/assets/purple name logo.svg">
+<svg width="1342" height="345" viewBox="0 0 1342 345" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M416.137 156.975H270.865C272.016 172.165 277.647 184.335 287.784 193.535C297.897 202.735 310.335 207.335 325.049 207.335C346.209 207.335 361.163 198.495 369.91 180.766H412.351C406.599 198.255 396.175 212.558 381.125 223.723C366.052 234.887 347.359 240.446 325.049 240.446C306.884 240.446 290.588 236.373 276.21 228.203C261.831 220.033 250.544 208.533 242.396 193.703C234.224 178.873 230.15 161.671 230.15 142.121C230.15 122.571 234.128 105.369 242.06 90.5385C249.993 75.7083 261.16 64.2562 275.538 56.2062C289.917 48.1562 306.428 44.1312 325.049 44.1312C343.669 44.1312 358.982 48.0364 373.025 55.8708C387.044 63.6812 397.996 74.6781 405.808 88.8135C413.621 102.949 417.551 119.241 417.551 137.641C417.551 144.78 417.096 151.225 416.161 156.951L416.137 156.975ZM376.452 125.23C376.212 110.735 371.036 99.1396 360.923 90.3948C350.786 81.65 338.253 77.2896 323.299 77.2896C309.712 77.2896 298.113 81.6021 288.455 90.2271C278.798 98.8521 273.046 110.52 271.201 125.254H376.452V125.23Z" fill="#5932EA"/>
+<path d="M502.076 79.35V184.575C502.076 191.715 503.753 196.818 507.084 199.932C510.415 203.047 516.119 204.58 524.171 204.58H548.327V237.355H517.269C499.56 237.355 485.972 233.21 476.554 224.945C467.112 216.655 462.415 203.215 462.415 184.575V79.35H439.984V47.2698H462.415V0H502.1V47.2698H548.351V79.35H502.1H502.076Z" fill="#5932EA"/>
+<path d="M854.926 53.475C866.765 59.6802 876.087 68.8802 882.869 81.075C889.65 93.2698 893.053 107.98 893.053 125.23V237.355H854.063V131.1C854.063 114.09 849.798 101.032 841.29 91.9521C832.783 82.8719 821.16 78.3198 806.446 78.3198C791.732 78.3198 780.038 82.8719 771.411 91.9521C762.783 101.032 758.47 114.09 758.47 131.1V237.355H719.48V131.1C719.48 114.09 715.214 101.032 706.707 91.9521C698.2 82.8719 686.577 78.3198 671.863 78.3198C657.149 78.3198 645.454 82.8719 636.827 91.9521C628.2 101.032 623.886 114.09 623.886 131.1V237.355H584.537V47.2698H623.886V69C630.333 61.1896 638.505 55.0802 648.378 50.7198C658.275 46.3594 668.843 44.1552 680.131 44.1552C695.324 44.1552 708.888 47.3656 720.846 53.8104C732.804 60.2552 742.006 69.575 748.453 81.7458C754.204 70.2458 763.167 61.0937 775.365 54.3135C787.563 47.5333 800.671 44.1312 814.714 44.1312C829.668 44.1312 843.064 47.2458 854.926 53.451V53.475Z" fill="#5932EA"/>
+<path d="M1278.91 141.115L1340.33 237.379H1295.8L1254.73 172.859L1216.07 237.379H1175L1236.42 143.894L1175 47.2938H1219.52L1260.6 111.814L1299.25 47.2938H1340.33L1278.91 141.139V141.115Z" fill="#5932EA"/>
+<path d="M934.99 201.657C945.592 201.657 954.186 193.065 954.186 182.467C954.186 171.868 945.592 163.276 934.99 163.276C924.391 163.276 915.795 171.868 915.795 182.467C915.795 193.065 924.391 201.657 934.99 201.657Z" fill="#5932EA"/>
+<path d="M191.307 55.2719C203.643 55.2719 213.642 45.2748 213.642 32.9427C213.642 20.6106 203.643 10.6135 191.307 10.6135C178.972 10.6135 168.973 20.6106 168.973 32.9427C168.973 45.2748 178.972 55.2719 191.307 55.2719Z" fill="#5932EA"/>
+<path d="M191.929 311.171H18.5957V343.491H191.929V311.171Z" fill="#5932EA"/>
+<path d="M191.28 246.747H148.863V289.153H191.28V246.747Z" fill="#5932EA"/>
+<path d="M105.059 33.6854C47.0419 33.6854 0 80.7156 0 138.719C0 196.722 47.0419 243.752 105.059 243.752C163.077 243.752 210.119 196.722 210.119 138.719C210.119 80.7156 163.077 33.6854 105.059 33.6854ZM105.371 208.869C67.0281 208.869 35.9225 177.795 35.9225 139.438C35.9225 101.08 67.0041 70.0063 105.371 70.0063C143.738 70.0063 174.819 101.08 174.819 139.438C174.819 177.795 143.738 208.869 105.371 208.869Z" fill="#5932EA"/>
+<path d="M963.94 210.738L1154.43 244.423L1077.29 2.34796L941.438 143.439L967.007 168.307L1061.16 70.8208L1101.69 198.615L969.931 175.567L963.94 210.738Z" fill="#5932EA"/>
+</svg>
+</file>
+
+<file path="src/components/landingpage/Footer.jsx">
+// src/components/landing page/Footer.jsx
+import * as React from "react";
+import { Link } from "react-router-dom";
+import appLogo from '../../assets/purple name logo.svg';
+
+const Footer = React.forwardRef(({ className, ...props }, ref) => {
+  return (
+    <footer
+      ref={ref}
+      // CHANGED to requested dark gray
+      className={`bg-[#1C1C1C] text-gray-300 py-16 px-6 lg:px-20 ${className}`} 
+      {...props}
+    >
+      <div className="max-w-7xl mx-auto">
+
+        {/* Large Animated Text */}
+        <div className="mb-12 overflow-hidden group relative h-[12rem] sm:h-[14rem] md:h-[16rem] lg:h-[20rem] xl:h-[24rem] flex items-center">
+          {/* Original text */}
+          <h2 className="absolute inset-0 flex items-center text-[10rem] sm:text-[12rem] md:text-[14rem] lg:text-[18rem] xl:text-[22rem] font-bold text-white leading-none tracking-tighter transition-all duration-500 group-hover:opacity-0 group-hover:-translate-y-6">
+            GetMax
+          </h2>
+
+          {/* Hover text */}
+          <h2 className="absolute inset-0 flex items-center text-[6rem] sm:text-[8rem] md:text-[10rem] lg:text-[13rem] xl:text-[16rem] font-bold text-white leading-none tracking-tighter opacity-0 translate-y-6 transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0">
+            Try it now
+          </h2>
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="flex flex-col sm:flex-row justify-between items-center pt-6 border-t border-gray-800/50">
+          {/* Logo and Copyright */}
+          <div className="flex items-center gap-3 mb-4 sm:mb-0">
+            <Link to="/" className="inline-flex items-center">
+              <img 
+                src={appLogo} 
+                alt="GetMax Logo" 
+                className="h-6 w-auto brightness-0 invert opacity-60 hover:opacity-100 transition-opacity" 
+              />
+            </Link>
+            <span className="text-xs text-gray-500">
+              © {new Date().getFullYear()} GetMax. All rights reserved.
+            </span>
+          </div>
+
+          {/* Privacy Link and Social Media */}
+          <div className="flex items-center gap-6">
+            <Link 
+              to="/privacy" 
+              className="text-sm text-gray-400 hover:text-white transition-colors"
+            >
+              Privacy Policy
+            </Link>
+            
+            <div className="flex items-center gap-4">
+
+              {/* Twitter */}
+              <a 
+                href="https://x.com/_Gauravshukla_" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-500 hover:text-white transition-colors"
+                aria-label="Twitter"
+              >
+                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </a>
+              {/* LinkedIn */}
+              <a 
+                href="https://www.linkedin.com/in/sriram-raghavan-getmax/?utm_source=share_via&utm_content=profile&utm_medium=member_android" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-500 hover:text-white transition-colors"
+                aria-label="LinkedIn"
+              >
+                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                </svg>
+              </a>
+
+              {/* Github */}
+              <a 
+                href="https://github.com/Gaurav896260" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-500 hover:text-white transition-colors"
+                aria-label="GitHub"
+              >
+                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path fillRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clipRule="evenodd"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+});
+
+Footer.displayName = "Footer";
+
+export { Footer };
+</file>
+
+<file path="src/components/landingpage/Products.jsx">
+'use client';
+import React from 'react';
+import { ZoomParallax } from '../ui/zoom-parallax.jsx';
+import { Code2, Brain, HeartPulse, Link2, Cloud, BarChart3 } from 'lucide-react';
+
+export default function Product() {
+	const services = [
+		{
+			title: 'Custom SaaS Development',
+			description: '',
+			icon: Code2,
+			backgroundColor: 'bg-gradient-to-br from-blue-500 to-indigo-600',
+			buttonText: 'Learn More',
+			rotatingWords: ["Development", "Testing", "Deployment"],
+		},
+		{
+			title: 'AI & Automation',
+			description: 'LLM workflows, claim automation, document extraction, chatbots.',
+			icon: Brain,
+			backgroundColor: 'bg-gradient-to-br from-violet-400 to-purple-500',
+			buttonText: 'Explore AI',
+		},
+		{
+			title: 'Healthcare Software',
+			description: 'HIPAA-ready systems built for clinics, hospitals, and digital health.',
+			icon: HeartPulse,
+			backgroundColor: 'bg-gradient-to-br from-emerald-400 to-teal-500',
+			buttonText: 'Get Started',
+			featured: true,
+		},
+		{
+			title: 'Integration Services',
+			description: 'EHR, insurance, payments, appointment systems.',
+			icon: Link2,
+			backgroundColor: 'bg-gradient-to-br from-amber-400 to-orange-500',
+			buttonText: 'View Services',
+		},
+		{
+			title: 'Cloud Infrastructure',
+			description: 'Scalable, secure cloud solutions with automated deployment.',
+			icon: Cloud,
+			backgroundColor: 'bg-gradient-to-br from-cyan-400 to-sky-500',
+			buttonText: 'Deploy Now',
+		},
+		{
+			title: 'Data Analytics',
+			description: 'Real-time insights and reporting for healthcare operations.',
+			icon: BarChart3,
+			backgroundColor: 'bg-gradient-to-br from-pink-400 to-rose-500',
+			buttonText: 'Analyze Data',
+		},
+	];
+
+	return (
+		<section className="w-full">
+			<div className="relative flex h-[50vh] items-center justify-center bg-white">
+				{/* Radial spotlight */}
+				<div
+					aria-hidden="true"
+					className="pointer-events-none absolute -top-1/2 left-1/2 h-[120vmin] w-[120vmin] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.1),transparent_50%)] blur-[30px]"
+				/>
+                {/* shift down title */}
+				<h1 className="text-center text-4xl md:text-7xl font-bold text-gray-900">
+					Explore Our Services
+				</h1>
+			</div>
+			<ZoomParallax services={services} />
+			<div className="h-[50vh] bg-white"/>
+		</section>
+	);
+}
+</file>
+
+<file path="src/components/ui/card-9.jsx">
+// 1. IMPORT LIBRARIES
+import * as React from 'react';
+import { useState, useEffect } from 'react';
+import { motion } from 'framer-motion';
+import { ArrowRight } from 'lucide-react';
+
+// 2. UTILITY FUNCTION (cn - for merging classes)
+function cn(...classes) {
+	return classes.filter(Boolean).join(' ');
+}
+
+// 3. DEFINE HOVER ANIMATION VARIANTS - Subtle and Premium
+const cardVariants = {
+	initial: {
+		scale: 1,
+		boxShadow: '0px 4px 12px -2px rgba(0, 0, 0, 0.08)',
+	},
+	hover: {
+		scale: 1.015,
+		boxShadow: '0px 12px 24px -4px rgba(0, 0, 0, 0.15)',
+		transition: { type: 'spring', stiffness: 400, damping: 25 },
+	},
+};
+
+const arrowVariants = {
+	initial: { x: 0 },
+	hover: { x: 4, transition: { type: 'spring', stiffness: 400, damping: 15 } },
+};
+
+// TEXT ROTATE COMPONENT
+const TextRotate = ({
+	texts,
+	rotationInterval = 2000,
+	initial = { y: "100%", opacity: 0 },
+	animate = { y: 0, opacity: 1 },
+	exit = { y: "-120%", opacity: 0 },
+	staggerDuration = 0,
+	staggerFrom = "first",
+	transition = { type: "spring", damping: 25, stiffness: 300 },
+	mainClassName = "",
+	splitLevelClassName = "",
+	elementLevelClassName = "",
+}) => {
+	const [currentTextIndex, setCurrentTextIndex] = useState(0);
+
+	const splitChars = (text) => {
+		if (typeof Intl !== "undefined" && "Segmenter" in Intl) {
+			const seg = new Intl.Segmenter("en", { granularity: "grapheme" });
+			return Array.from(seg.segment(text), ({ segment }) => segment);
+		}
+		return Array.from(text);
+	};
+
+	const getElements = () => {
+		const current = texts[currentTextIndex];
+		return current.split(" ").map((word, i, arr) => ({
+			characters: splitChars(word),
+			needsSpace: i !== arr.length - 1,
+		}));
+	};
+
+	const staggerDelay = (index, total) => {
+		if (staggerFrom === "first") return index * staggerDuration;
+		if (staggerFrom === "last") return (total - 1 - index) * staggerDuration;
+		if (staggerFrom === "center") {
+			const center = Math.floor(total / 2);
+			return Math.abs(center - index) * staggerDuration;
+		}
+		return Math.abs(staggerFrom - index) * staggerDuration;
+	};
+
+	useEffect(() => {
+		const id = setInterval(() => {
+			setCurrentTextIndex((prev) => (prev + 1) % texts.length);
+		}, rotationInterval);
+
+		return () => clearInterval(id);
+	}, [texts.length, rotationInterval]);
+
+	const elements = getElements();
+
+	return (
+		<motion.span
+			className={`flex flex-wrap whitespace-pre-wrap ${mainClassName}`}
+			layout
+			transition={transition}
+		>
+			<span className="sr-only">{texts[currentTextIndex]}</span>
+
+			<motion.div key={currentTextIndex} className="flex flex-wrap" layout>
+				{elements.map((wordObj, wordIndex, arr) => {
+					const prevCount = arr
+						.slice(0, wordIndex)
+						.reduce((sum, w) => sum + w.characters.length, 0);
+
+					const totalChars = arr.reduce(
+						(sum, w) => sum + w.characters.length,
+						0
+					);
+
+					return (
+						<span key={wordIndex} className={`inline-flex ${splitLevelClassName}`}>
+							{wordObj.characters.map((char, charIndex) => (
+								<motion.span
+									key={charIndex}
+									initial={initial}
+									animate={animate}
+									exit={exit}
+									transition={{
+										...transition,
+										delay: staggerDelay(prevCount + charIndex, totalChars),
+									}}
+									className={`inline-block ${elementLevelClassName}`}
+								>
+									{char}
+								</motion.span>
+							))}
+							{wordObj.needsSpace && <span> </span>}
+						</span>
+					);
+				})}
+			</motion.div>
+		</motion.span>
+	);
+};
+
+// 4. MINIMAL BLACK & WHITE THEME - Premium Look
+function getAccentColorClass(backgroundColor) {
+	// All cards get the same minimal black/white styling
+	return { 
+		accent: 'bg-gray-300', 
+		text: 'text-gray-900', 
+		cardBg: 'bg-white' 
+	};
+}
+
+// 5. CREATE THE COMPONENT
+const ChallengeCard = React.forwardRef(
+	(
+		{
+			title,
+			description,
+			buttonText,
+			icon: Icon,
+			className,
+			backgroundColor = 'bg-gray-200',
+			featured = false,
+			rotatingWords = null, // Array of words to rotate in title
+		},
+		ref
+	) => {
+		const { accent: accentBg, text: accentText, cardBg } = getAccentColorClass(backgroundColor);
+
+		// Split title into parts if rotatingWords is provided
+		const titleParts = rotatingWords 
+			? title.split(rotatingWords[0]).map(part => part.trim()) 
+			: [title];
+
+		return (
+			<motion.div
+				ref={ref}
+				className={cn(
+					'group relative flex w-full h-full flex-col overflow-hidden rounded-xl p-6 pb-8 text-gray-900 shadow-md hover:shadow-xl transition-all duration-300 border-2 border-gray-200 hover:border-gray-300',
+					cardBg,
+					className
+				)}
+				variants={cardVariants}
+				initial="initial"
+				whileHover="hover"
+				aria-label={`${title}: ${description}`}
+			>
+				
+				{/* Top Accent Dots */}
+				<div className="flex w-full items-center justify-between pb-4">
+					<div className="flex space-x-1">
+						<span className="h-2 w-2 rounded-full bg-gray-300" />
+						<span className="h-2 w-2 rounded-full bg-gray-300" />
+					</div>
+				</div>
+
+				{/* Card Content */}
+				<div className="flex flex-col flex-grow">
+					<p className="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-1">
+						{featured ? '✨ FEATURED SERVICE' : 'OUR SERVICE'}
+					</p>
+
+					<h2 className="text-xl md:text-2xl font-extrabold tracking-tight leading-snug text-gray-900 mt-0 mb-2">
+						{rotatingWords ? (
+							<span className="flex flex-wrap items-center gap-2">
+								{titleParts[0] && <span>{titleParts[0]}</span>}
+								<TextRotate
+									texts={rotatingWords}
+									mainClassName="text-white px-3 py-1.5 rounded-lg bg-gradient-to-r from-blue-600 to-cyan-500 shadow-lg text-xl md:text-2xl font-extrabold"
+									staggerFrom="last"
+									staggerDuration={0.015}
+									splitLevelClassName="overflow-hidden pb-1"
+									transition={{ type: "spring", damping: 30, stiffness: 400 }}
+								/>
+								{titleParts[1] && <span>{titleParts[1]}</span>}
+							</span>
+						) : (
+							title
+						)}
+					</h2>
+
+					<div className={`h-1 w-8 rounded-full mb-3 ${accentBg}`} />
+
+					<p className="text-sm font-medium text-gray-600 leading-relaxed flex-grow mb-4">
+						{description}
+					</p>
+				</div>
+			</motion.div>
+		);
+	}
+);
+
+ChallengeCard.displayName = 'ChallengeCard';
+
+export { ChallengeCard };
+</file>
+
+<file path="src/components/ui/Threads.css">
+.threads-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.threads-container canvas {
+  width: 100%;
+  height: 100%;
+}
+</file>
+
+<file path="src/components/ui/Threads.jsx">
+import { useEffect, useRef } from 'react';
+import { Renderer, Program, Mesh, Triangle, Color } from 'ogl';
+
+import './Threads.css';
+
+const vertexShader = `
+attribute vec2 position;
+attribute vec2 uv;
+varying vec2 vUv;
+void main() {
+  vUv = uv;
+  gl_Position = vec4(position, 0.0, 1.0);
+}
+`;
+
+const fragmentShader = `
+precision highp float;
+
+uniform float iTime;
+uniform vec3 iResolution;
+uniform vec3 uColor;
+uniform float uAmplitude;
+uniform float uDistance;
+uniform vec2 uMouse;
+
+#define PI 3.1415926538
+
+const int u_line_count = 40;
+const float u_line_width = 7.0;
+const float u_line_blur = 10.0;
+
+float Perlin2D(vec2 P) {
+    vec2 Pi = floor(P);
+    vec4 Pf_Pfmin1 = P.xyxy - vec4(Pi, Pi + 1.0);
+    vec4 Pt = vec4(Pi.xy, Pi.xy + 1.0);
+    Pt = Pt - floor(Pt * (1.0 / 71.0)) * 71.0;
+    Pt += vec2(26.0, 161.0).xyxy;
+    Pt *= Pt;
+    Pt = Pt.xzxz * Pt.yyww;
+    vec4 hash_x = fract(Pt * (1.0 / 951.135664));
+    vec4 hash_y = fract(Pt * (1.0 / 642.949883));
+    vec4 grad_x = hash_x - 0.49999;
+    vec4 grad_y = hash_y - 0.49999;
+    vec4 grad_results = inversesqrt(grad_x * grad_x + grad_y * grad_y)
+        * (grad_x * Pf_Pfmin1.xzxz + grad_y * Pf_Pfmin1.yyww);
+    grad_results *= 1.4142135623730950;
+    vec2 blend = Pf_Pfmin1.xy * Pf_Pfmin1.xy * Pf_Pfmin1.xy
+               * (Pf_Pfmin1.xy * (Pf_Pfmin1.xy * 6.0 - 15.0) + 10.0);
+    vec4 blend2 = vec4(blend, vec2(1.0 - blend));
+    return dot(grad_results, blend2.zxzx * blend2.wwyy);
+}
+
+float pixel(float count, vec2 resolution) {
+    return (1.0 / max(resolution.x, resolution.y)) * count;
+}
+
+float lineFn(vec2 st, float width, float perc, float offset, vec2 mouse, float time, float amplitude, float distance) {
+    float split_offset = (perc * 0.4);
+    float split_point = 0.1 + split_offset;
+
+    float amplitude_normal = smoothstep(split_point, 0.7, st.x);
+    float amplitude_strength = 0.5;
+    float finalAmplitude = amplitude_normal * amplitude_strength
+                           * amplitude * (1.0 + (mouse.y - 0.5) * 0.2);
+
+    float time_scaled = time / 10.0 + (mouse.x - 0.5) * 1.0;
+    float blur = smoothstep(split_point, split_point + 0.05, st.x) * perc;
+
+    float xnoise = mix(
+        Perlin2D(vec2(time_scaled, st.x + perc) * 2.5),
+        Perlin2D(vec2(time_scaled, st.x + time_scaled) * 3.5) / 1.5,
+        st.x * 0.3
+    );
+
+    float y = 0.5 + (perc - 0.5) * distance + xnoise / 2.0 * finalAmplitude;
+
+    float line_start = smoothstep(
+        y + (width / 2.0) + (u_line_blur * pixel(1.0, iResolution.xy) * blur),
+        y,
+        st.y
+    );
+
+    float line_end = smoothstep(
+        y,
+        y - (width / 2.0) - (u_line_blur * pixel(1.0, iResolution.xy) * blur),
+        st.y
+    );
+
+    return clamp(
+        (line_start - line_end) * (1.0 - smoothstep(0.0, 1.0, pow(perc, 0.3))),
+        0.0,
+        1.0
+    );
+}
+
+void mainImage(out vec4 fragColor, in vec2 fragCoord) {
+    vec2 uv = fragCoord / iResolution.xy;
+
+    float line_strength = 1.0;
+    for (int i = 0; i < u_line_count; i++) {
+        float p = float(i) / float(u_line_count);
+        line_strength *= (1.0 - lineFn(
+            uv,
+            u_line_width * pixel(1.0, iResolution.xy) * (1.0 - p),
+            p,
+            (PI * 1.0) * p,
+            uMouse,
+            iTime,
+            uAmplitude,
+            uDistance
+        ));
+    }
+
+    float colorVal = 1.0 - line_strength;
+    fragColor = vec4(uColor * colorVal, colorVal);
+}
+
+void main() {
+    mainImage(gl_FragColor, gl_FragCoord.xy);
+}
+`;
+
+const Threads = ({ color = [0, 0, 0], amplitude = 1, distance = 0, enableMouseInteraction = false, ...rest }) => {
+  const containerRef = useRef(null);
+  const animationFrameId = useRef();
+
+  useEffect(() => {
+    if (!containerRef.current) return;
+    const container = containerRef.current;
+
+    const renderer = new Renderer({ alpha: true });
+    const gl = renderer.gl;
+    gl.clearColor(0, 0, 0, 0);
+    gl.enable(gl.BLEND);
+    gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    container.appendChild(gl.canvas);
+
+    const geometry = new Triangle(gl);
+    const program = new Program(gl, {
+      vertex: vertexShader,
+      fragment: fragmentShader,
+      uniforms: {
+        iTime: { value: 0 },
+        iResolution: {
+          value: new Color(gl.canvas.width, gl.canvas.height, gl.canvas.width / gl.canvas.height)
+        },
+        uColor: { value: new Color(...color) },
+        uAmplitude: { value: amplitude },
+        uDistance: { value: distance },
+        uMouse: { value: new Float32Array([0.5, 0.5]) }
+      }
+    });
+
+    const mesh = new Mesh(gl, { geometry, program });
+
+    function resize() {
+      const { clientWidth, clientHeight } = container;
+      renderer.setSize(clientWidth, clientHeight);
+      program.uniforms.iResolution.value.r = clientWidth;
+      program.uniforms.iResolution.value.g = clientHeight;
+      program.uniforms.iResolution.value.b = clientWidth / clientHeight;
+    }
+    window.addEventListener('resize', resize);
+    resize();
+
+    let currentMouse = [0.5, 0.5];
+    let targetMouse = [0.5, 0.5];
+
+    function handleMouseMove(e) {
+      const rect = container.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width;
+      const y = 1.0 - (e.clientY - rect.top) / rect.height;
+      targetMouse = [x, y];
+    }
+    function handleMouseLeave() {
+      targetMouse = [0.5, 0.5];
+    }
+    if (enableMouseInteraction) {
+      container.addEventListener('mousemove', handleMouseMove);
+      container.addEventListener('mouseleave', handleMouseLeave);
+    }
+
+    function update(t) {
+      if (enableMouseInteraction) {
+        const smoothing = 0.05;
+        currentMouse[0] += smoothing * (targetMouse[0] - currentMouse[0]);
+        currentMouse[1] += smoothing * (targetMouse[1] - currentMouse[1]);
+        program.uniforms.uMouse.value[0] = currentMouse[0];
+        program.uniforms.uMouse.value[1] = currentMouse[1];
+      } else {
+        program.uniforms.uMouse.value[0] = 0.5;
+        program.uniforms.uMouse.value[1] = 0.5;
+      }
+      program.uniforms.iTime.value = t * 0.001;
+
+      renderer.render({ scene: mesh });
+      animationFrameId.current = requestAnimationFrame(update);
+    }
+    animationFrameId.current = requestAnimationFrame(update);
+
+    return () => {
+      if (animationFrameId.current) cancelAnimationFrame(animationFrameId.current);
+      window.removeEventListener('resize', resize);
+
+      if (enableMouseInteraction) {
+        container.removeEventListener('mousemove', handleMouseMove);
+        container.removeEventListener('mouseleave', handleMouseLeave);
+      }
+      if (container.contains(gl.canvas)) container.removeChild(gl.canvas);
+      gl.getExtension('WEBGL_lose_context')?.loseContext();
+    };
+  }, [color, amplitude, distance, enableMouseInteraction]);
+
+  return <div ref={containerRef} className="threads-container" {...rest} />;
+};
+
+export default Threads;
+</file>
+
+<file path="src/components/ui/timeline.jsx">
+import {
+  useScroll,
+  useTransform,
+  motion,
+} from "framer-motion";
+import { useEffect, useRef, useState } from "react";
+
+export const Timeline = ({ data }) => {
+  const ref = useRef(null);
+  const containerRef = useRef(null);
+  const [height, setHeight] = useState(0);
+
+  useEffect(() => {
+    if (ref.current) {
+      const rect = ref.current.getBoundingClientRect();
+      setHeight(rect.height);
+    }
+  }, [ref]);
+
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start 10%", "end 50%"],
+  });
+
+  const heightTransform = useTransform(scrollYProgress, [0, 1], [0, height]);
+  const opacityTransform = useTransform(scrollYProgress, [0, 0.1], [0, 1]);
+
+  return (
+    <div
+      className="w-full bg-white dark:bg-neutral-950 font-sans md:px-10"
+      ref={containerRef}
+    >
+      <div className="max-w-7xl mx-auto py-20 px-4 md:px-8 lg:px-10">
+        <motion.h2 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+          className="text-lg md:text-4xl mb-4 text-black dark:text-white max-w-4xl font-bold"
+        >
+          Our Journey in Healthcare Technology
+        </motion.h2>
+        <motion.p 
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+          viewport={{ once: true }}
+          className="text-neutral-700 dark:text-neutral-300 text-sm md:text-base max-w-sm"
+        >
+          Building innovative solutions and transforming healthcare delivery through technology.
+        </motion.p>
+      </div>
+
+      <div ref={ref} className="relative max-w-7xl mx-auto pb-20">
+        {data.map((item, index) => (
+          <motion.div
+            key={index}
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: index * 0.2 }}
+            viewport={{ once: true, margin: "-100px" }}
+            className="flex justify-start pt-10 md:pt-40 md:gap-10"
+          >
+            <div className="sticky flex flex-col md:flex-row z-40 items-center top-40 self-start max-w-xs lg:max-w-sm md:w-full">
+              <div className="h-10 absolute left-3 md:left-3 w-10 rounded-full bg-white dark:bg-black flex items-center justify-center">
+                <div className="h-4 w-4 rounded-full bg-neutral-200 dark:bg-neutral-800 border border-neutral-300 dark:border-neutral-700 p-2" />
+              </div>
+              <h3 className="hidden md:block text-xl md:pl-20 md:text-5xl font-bold text-neutral-500 dark:text-neutral-500 ">
+                {item.title}
+              </h3>
+            </div>
+
+            <div className="relative pl-20 pr-4 md:pl-4 w-full">
+              <h3 className="md:hidden block text-2xl mb-4 text-left font-bold text-neutral-500 dark:text-neutral-500">
+                {item.title}
+              </h3>
+              {item.content}
+            </div>
+          </motion.div>
+        ))}
+        <div
+          style={{
+            height: height + "px",
+          }}
+          className="absolute md:left-8 left-8 top-0 overflow-hidden w-[2px] bg-[linear-gradient(to_bottom,var(--tw-gradient-stops))] from-transparent from-[0%] via-neutral-200 dark:via-neutral-700 to-transparent to-[99%]  [mask-image:linear-gradient(to_bottom,transparent_0%,black_10%,black_90%,transparent_100%)] "
+        >
+          <motion.div
+            style={{
+              height: heightTransform,
+              opacity: opacityTransform,
+            }}
+            className="absolute inset-x-0 top-0  w-[2px] bg-gradient-to-t from-purple-500 via-blue-500 to-transparent from-[0%] via-[10%] rounded-full"
+          />
+        </div>
+      </div>
+    </div>
+  );
+};
+</file>
+
+<file path="src/components/ui/zoom-parallax.jsx">
+'use client';
+
+import { useScroll, useTransform, motion } from 'framer-motion';
+import { useRef } from 'react';
+import { ChallengeCard } from './card-9.jsx';
+
+/**
+ * ZoomParallax Component
+ * @param {Object} props
+ * @param {Array<{title: string, description: string, icon: string, backgroundColor: string, buttonText: string, featured?: boolean}>} props.services - Array of services to be displayed in the parallax effect
+ */
+export function ZoomParallax({ services }) {
+	const container = useRef(null);
+	const { scrollYProgress } = useScroll({
+		target: container,
+		offset: ['start start', 'end end'],
+	});
+
+	const scale4 = useTransform(scrollYProgress, [0, 1], [1, 4]);
+	const scale5 = useTransform(scrollYProgress, [0, 1], [1, 5]);
+	const scale6 = useTransform(scrollYProgress, [0, 1], [1, 6]);
+	const scale8 = useTransform(scrollYProgress, [0, 1], [1, 8]);
+	const scale9 = useTransform(scrollYProgress, [0, 1], [1, 9]);
+
+	const scales = [scale4, scale5, scale6, scale5, scale6, scale8];
+
+	return (
+		<div ref={container} className="relative h-[300vh]">
+			<div className="sticky top-0 h-screen overflow-hidden">
+				{services.map((service, index) => {
+					const scale = scales[index % scales.length];
+
+					return (
+						<motion.div
+							key={index}
+							style={{ scale }}
+							className={`absolute top-0 flex h-full w-full items-center justify-center ${index === 1 ? '[&>div]:!-top-[30vh] [&>div]:!left-[5vw] [&>div]:!h-[30vh] [&>div]:!w-[35vw]' : ''} ${index === 2 ? '[&>div]:!-top-[10vh] [&>div]:!-left-[25vw] [&>div]:!h-[45vh] [&>div]:!w-[20vw]' : ''} ${index === 3 ? '[&>div]:!left-[27.5vw] [&>div]:!h-[25vh] [&>div]:!w-[25vw]' : ''} ${index === 4 ? '[&>div]:!top-[27.5vh] [&>div]:!left-[5vw] [&>div]:!h-[25vh] [&>div]:!w-[20vw]' : ''} ${index === 5 ? '[&>div]:!top-[27.5vh] [&>div]:!-left-[22.5vw] [&>div]:!h-[25vh] [&>div]:!w-[30vw]' : ''}`}
+						>
+							<div className="relative h-[25vh] w-[25vw]">
+								<ChallengeCard
+									title={service.title}
+									description={service.description}
+									buttonText={service.buttonText}
+									icon={service.icon}
+									backgroundColor={service.backgroundColor}
+									featured={service.featured}
+									rotatingWords={service.rotatingWords}
+								/>
+							</div>
+						</motion.div>
+					);
+				})}
+			</div>
+		</div>
+	);
+}
+</file>
+
+<file path="src/lib/utils.js">
+import { clsx } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+export function cn(...inputs) {
+  return twMerge(clsx(inputs));
+}
+</file>
+
+<file path="src/pages/LandingPage.jsx">
+import { motion } from "framer-motion";
+import { useState, useEffect } from "react";
+import Lenis from '@studio-freight/lenis';
+import Product from '../components/landingpage/Products.jsx';
+import { Footer } from "../components/landingpage/Footer.jsx";
+import { Timeline } from '../components/ui/timeline.jsx';
+import { Sparkles, Zap, Award, Brain } from 'lucide-react';
+import Threads from '../components/ui/Threads.jsx';
+
+
+// -------------------------------------
+// TextRotate Component
+// -------------------------------------
+const TextRotate = ({
+  texts,
+  rotationInterval = 2000,
+  initial = { y: "100%", opacity: 0 },
+  animate = { y: 0, opacity: 1 },
+  exit = { y: "-120%", opacity: 0 },
+  staggerDuration = 0,
+  staggerFrom = "first",
+  transition = { type: "spring", damping: 25, stiffness: 300 },
+  mainClassName = "",
+  splitLevelClassName = "",
+  elementLevelClassName = "",
+}) => {
+  const [currentTextIndex, setCurrentTextIndex] = useState(0);
+
+  const splitChars = (text) => {
+    if (typeof Intl !== "undefined" && "Segmenter" in Intl) {
+      const seg = new Intl.Segmenter("en", { granularity: "grapheme" });
+      return Array.from(seg.segment(text), ({ segment }) => segment);
+    }
+    return Array.from(text);
+  };
+
+  const getElements = () => {
+    const current = texts[currentTextIndex];
+    return current.split(" ").map((word, i, arr) => ({
+      characters: splitChars(word),
+      needsSpace: i !== arr.length - 1,
+    }));
+  };
+
+  const staggerDelay = (index, total) => {
+    if (staggerFrom === "first") return index * staggerDuration;
+    if (staggerFrom === "last") return (total - 1 - index) * staggerDuration;
+    if (staggerFrom === "center") {
+      const center = Math.floor(total / 2);
+      return Math.abs(center - index) * staggerDuration;
+    }
+    return Math.abs(staggerFrom - index) * staggerDuration;
+  };
+
+  useEffect(() => {
+    const id = setInterval(() => {
+      setCurrentTextIndex((prev) => (prev + 1) % texts.length);
+    }, rotationInterval);
+
+    return () => clearInterval(id);
+  }, [texts.length, rotationInterval]);
+
+  const elements = getElements();
+
+  return (
+    <motion.span
+      className={`flex flex-wrap whitespace-pre-wrap ${mainClassName}`}
+      layout
+      transition={transition}
+    >
+      <span className="sr-only">{texts[currentTextIndex]}</span>
+
+      <motion.div key={currentTextIndex} className="flex flex-wrap" layout>
+        {elements.map((wordObj, wordIndex, arr) => {
+          const prevCount = arr
+            .slice(0, wordIndex)
+            .reduce((sum, w) => sum + w.characters.length, 0);
+
+          const totalChars = arr.reduce(
+            (sum, w) => sum + w.characters.length,
+            0
+          );
+
+          return (
+            <span key={wordIndex} className={`inline-flex ${splitLevelClassName}`}>
+              {wordObj.characters.map((char, charIndex) => (
+                <motion.span
+                  key={charIndex}
+                  initial={initial}
+                  animate={animate}
+                  exit={exit}
+                  transition={{
+                    ...transition,
+                    delay: staggerDelay(prevCount + charIndex, totalChars),
+                  }}
+                  className={`inline-block ${elementLevelClassName}`}
+                >
+                  {char}
+                </motion.span>
+              ))}
+              {wordObj.needsSpace && <span> </span>}
+            </span>
+          );
+        })}
+      </motion.div>
+    </motion.span>
+  );
+};
+
+// -------------------------------------
+// Timeline Data
+// -------------------------------------
+const timelineData = [
+  {
+    title: "2024",
+    content: (
+      <div>
+        <p className="text-neutral-800 dark:text-neutral-200 text-xs md:text-sm font-normal mb-8">
+          Launched GetMax healthcare platform with full HIPAA compliance and AI-powered automation.
+          Delivered 12+ enterprise projects across healthcare, fintech, and SaaS sectors.
+        </p>
+        <div className="grid grid-cols-2 gap-4">
+          <div className="rounded-lg bg-gradient-to-br from-blue-50 to-indigo-100 p-6 h-32 flex flex-col justify-center">
+            <Sparkles className="w-8 h-8 text-indigo-600 mb-2" />
+            <p className="text-sm font-semibold text-gray-800">50+ Projects</p>
+            <p className="text-xs text-gray-600">Successfully delivered</p>
+          </div>
+          <div className="rounded-lg bg-gradient-to-br from-emerald-50 to-teal-100 p-6 h-32 flex flex-col justify-center">
+            <Zap className="w-8 h-8 text-teal-600 mb-2" />
+            <p className="text-sm font-semibold text-gray-800">99.9% Uptime</p>
+            <p className="text-xs text-gray-600">System reliability</p>
+          </div>
+          <div className="rounded-lg bg-gradient-to-br from-violet-50 to-purple-100 p-6 h-32 flex flex-col justify-center">
+            <Brain className="w-8 h-8 text-purple-600 mb-2" />
+            <p className="text-sm font-semibold text-gray-800">AI-Powered</p>
+            <p className="text-xs text-gray-600">Smart automation</p>
+          </div>
+          <div className="rounded-lg bg-gradient-to-br from-amber-50 to-orange-100 p-6 h-32 flex flex-col justify-center">
+            <Award className="w-8 h-8 text-orange-600 mb-2" />
+            <p className="text-sm font-semibold text-gray-800">HIPAA Ready</p>
+            <p className="text-xs text-gray-600">Healthcare certified</p>
+          </div>
+        </div>
+      </div>
+    ),
+  },
+  {
+    title: "2023",
+    content: (
+      <div>
+        <p className="text-neutral-800 dark:text-neutral-200 text-xs md:text-sm font-normal mb-8">
+          Expanded service offerings to include AI automation and cloud infrastructure.
+          Built strategic partnerships with leading healthcare providers.
+        </p>
+        <p className="text-neutral-800 dark:text-neutral-200 text-xs md:text-sm font-normal mb-8">
+          Established robust development processes and quality assurance protocols
+          that set new industry standards for healthcare software.
+        </p>
+        <div className="space-y-3">
+          <div className="flex gap-2 items-center text-neutral-700 dark:text-neutral-300 text-xs md:text-sm">
+            ✅ Expanded to 5 new healthcare markets
+          </div>
+          <div className="flex gap-2 items-center text-neutral-700 dark:text-neutral-300 text-xs md:text-sm">
+            ✅ Launched AI document processing
+          </div>
+          <div className="flex gap-2 items-center text-neutral-700 dark:text-neutral-300 text-xs md:text-sm">
+            ✅ Achieved SOC 2 Type II certification
+          </div>
+          <div className="flex gap-2 items-center text-neutral-700 dark:text-neutral-300 text-xs md:text-sm">
+            ✅ Built enterprise API platform
+          </div>
+        </div>
+      </div>
+    ),
+  },
+  {
+    title: "Key Milestones",
+    content: (
+      <div>
+        <p className="text-neutral-800 dark:text-neutral-200 text-xs md:text-sm font-normal mb-4">
+          Major achievements and continuous innovation in healthcare technology
+        </p>
+        <div className="mb-8 space-y-2">
+          <div className="flex gap-2 items-center text-neutral-700 dark:text-neutral-300 text-xs md:text-sm">
+            ✅ HIPAA Compliance Certification
+          </div>
+          <div className="flex gap-2 items-center text-neutral-700 dark:text-neutral-300 text-xs md:text-sm">
+            ✅ AI-Powered Document Processing
+          </div>
+          <div className="flex gap-2 items-center text-neutral-700 dark:text-neutral-300 text-xs md:text-sm">
+            ✅ Real-time Healthcare Analytics Platform
+          </div>
+          <div className="flex gap-2 items-center text-neutral-700 dark:text-neutral-300 text-xs md:text-sm">
+            ✅ Automated Claim Processing System
+          </div>
+          <div className="flex gap-2 items-center text-neutral-700 dark:text-neutral-300 text-xs md:text-sm">
+            ✅ Multi-tenant SaaS Infrastructure
+          </div>
+        </div>
+      </div>
+    ),
+  },
+];
+
+// -------------------------------------
+// Landing Page
+// -------------------------------------
+
+function LandingPage() {
+  // Initialize Lenis smooth scroll
+  useEffect(() => {
+    const lenis = new Lenis({
+      duration: 1.2,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      orientation: 'vertical',
+      smoothWheel: true,
+    });
+
+    function raf(time) {
+      lenis.raf(time);
+      requestAnimationFrame(raf);
+    }
+
+    requestAnimationFrame(raf);
+
+    return () => {
+      lenis.destroy();
+    };
+  }, []);
+
+  return (
+    <div className="min-h-screen bg-white">
+
+      {/* Navbar */}
+      <nav className="border-b border-gray-200 sticky top-0 bg-white/80 backdrop-blur-md z-50">
+        <div className="container mx-auto px-4 py-4 flex justify-between items-center">
+          <img src="/logo.svg" className="h-8" alt="Logo" />
+
+          <div className="hidden md:flex gap-8 text-gray-700 font-medium">
+            <a href="#home" className="hover:text-gray-900 transition-colors">Home</a>
+            <a href="#products" className="hover:text-gray-900 transition-colors">Products</a>
+            <a href="/connects" className="hover:text-gray-900 transition-colors">Connects</a>
+            <a href="#journey" className="hover:text-gray-900 transition-colors">Journey</a>
+            <a href="#" className="hover:text-gray-900 transition-colors">About</a>
+            <a href="#" className="hover:text-gray-900 transition-colors">Contact</a>
+          </div>
+        </div>
+      </nav>
+
+      {/* HERO with Threads Background */}
+      <section id="home" className="relative min-h-screen flex items-center justify-center">
+        {/* Threads Background - Full Width */}
+        <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none">
+          <Threads
+            color={[0, 0, 0]}
+            amplitude={1.5}
+            distance={0.3}
+            enableMouseInteraction={true}
+          />
+        </div>
+
+        {/* Hero Content - Original Layout */}
+        <div className="container mx-auto px-4 pt-4 pb-28 relative z-10">
+          <div className="flex flex-col items-center text-center">
+            {/* Top Line */}
+            <motion.h2
+              initial={{ opacity: 0, y: -15 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              className="text-2xl sm:text-3xl md:text-4xl mb-4 flex items-center gap-2 whitespace-nowrap"
+            >
+              <span className="flex items-center gap-2">
+                At
+                <img
+                  src="/purple name logo.svg"
+                  alt="GetMax"
+                  className="h-7 md:h-10"
+                  style={{ marginBottom: "-8px" }}
+                />
+                , <span className="relative -top-[2px]">We</span>
+              </span>
+            </motion.h2>
+
+            {/* Main Heading */}
+            <motion.h1
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7 }}
+              className="text-5xl sm:text-6xl md:text-8xl font-bold text-gray-900 leading-tight"
+            >
+              <div className="flex items-center gap-4 whitespace-nowrap">
+                <motion.span>Make healthcare</motion.span>
+
+                <TextRotate
+                  texts={[
+                    "clinical-ready",
+                    "HIPAA-secure",
+                    "patient-focused",
+                    "practice-ready",
+                    "care-optimized",
+                    "workload-free",
+                    "reliable",
+                  ]}
+                  mainClassName="text-white px-5 md:px-6 py-3 md:py-3.5 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 text-4xl sm:text-5xl md:text-6xl shadow-xl"
+                  staggerFrom="last"
+                  staggerDuration={0.025}
+                  splitLevelClassName="overflow-hidden pb-1"
+                  transition={{ type: "spring", damping: 30, stiffness: 400 }}
+                />
+              </div>
+            </motion.h1>
+          </div>
+        </div>
+      </section>
+
+      {/* PRODUCT SECTION */}
+      <section id="products">
+        <Product />
+      </section>
+
+      {/* TIMELINE / JOURNEY SECTION */}
+      <section id="journey" className="bg-gradient-to-b from-white to-gray-50">
+        <Timeline data={timelineData} />
+      </section>
+      <Footer />
+
+    </div>
+  );
+}
+
+export default LandingPage;
+</file>
+
+<file path="src/pages/Products.jsx">
+import { motion } from "framer-motion";
+import { useState } from "react";
+import { useNavigate } from "react-router-dom";
+import { Footer } from "../components/landingpage/Footer";
+
+const ProductCard = ({ project, index, variant = "default" }) => {
+  const [isHovered, setIsHovered] = useState(false);
+  const navigate = useNavigate();
+
+  const handleClick = () => {
+    navigate(`/project/${project.id}`);
+  };
+
+  // Different card styles based on variant
+  const cardStyles = {
+    large: "col-span-2 row-span-2",
+    wide: "col-span-2",
+    tall: "row-span-2",
+    default: "col-span-1"
+  };
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5, delay: index * 0.1 }}
+      className={`relative cursor-pointer overflow-hidden rounded-3xl shadow-lg transition-all duration-300 hover:shadow-2xl ${cardStyles[variant]}`}
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
+      onClick={handleClick}
+    >
+      {/* Background */}
+      <div
+        className={`absolute inset-0 ${
+          project.status === "completed"
+            ? "bg-gradient-to-br from-gray-50 to-gray-100"
+            : "bg-gradient-to-br from-gray-800 to-gray-900"
+        }`}
+      />
+
+      {/* Content Container */}
+      <div className="relative h-full w-full p-8 flex flex-col">
+        {project.status === "completed" ? (
+          <>
+            {/* Completed Project Card */}
+            <div className="flex-1 flex flex-col justify-between">
+              {/* Header with status badge */}
+              <div className="flex items-start justify-between mb-6">
+                <div className="flex items-center gap-2">
+                  <div className="w-3 h-3 rounded-full bg-green-500"></div>
+                  <span className="text-xs font-semibold text-gray-600 uppercase tracking-wider">
+                    Completed
+                  </span>
+                </div>
+                <div className="w-10 h-10 rounded-xl bg-white/50 flex items-center justify-center">
+                  <svg className="w-5 h-5 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+              </div>
+
+              {/* Project Image */}
+              <div className="flex-1 flex items-center justify-center mb-6">
+                <motion.img
+                  src={project.image}
+                  alt={project.title}
+                  className="max-w-full max-h-full object-contain rounded-2xl"
+                  animate={{ scale: isHovered ? 1.05 : 1 }}
+                  transition={{ duration: 0.3 }}
+                />
+              </div>
+
+              {/* Project Info */}
+              <div>
+                <h3 className="text-2xl font-bold text-gray-900 mb-2">
+                  {project.title}
+                </h3>
+                <p className="text-sm text-gray-600 mb-4">
+                  {project.tagline}
+                </p>
+                
+                {/* Technologies */}
+                <div className="flex flex-wrap gap-2 mb-4">
+                  {project.technologies.slice(0, 3).map((tech, idx) => (
+                    <span
+                      key={idx}
+                      className="px-3 py-1 bg-white rounded-full text-xs font-medium text-gray-700"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+
+                {/* Rating/Stats */}
+                <div className="flex items-center gap-4 text-sm text-gray-600">
+                  <div className="flex items-center gap-1">
+                    <svg className="w-4 h-4 text-yellow-500" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                    <span className="font-semibold">4.9</span>
+                    <span className="text-gray-400">(1208 Reviews)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Hover Effect - Arrow */}
+            <motion.div
+              initial={{ opacity: 0, x: -10 }}
+              animate={{ opacity: isHovered ? 1 : 0, x: isHovered ? 0 : -10 }}
+              transition={{ duration: 0.3 }}
+              className="absolute bottom-8 right-8"
+            >
+              <div className="w-12 h-12 rounded-full bg-gray-900 flex items-center justify-center">
+                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </div>
+            </motion.div>
+          </>
+        ) : (
+          <>
+            {/* In-Progress Project Card - Dark Theme */}
+            <div className="flex-1 flex flex-col justify-between">
+              {/* Header with status badge */}
+              <div className="flex items-start justify-between mb-6">
+                <div className="flex items-center gap-2">
+                  <div className="w-3 h-3 rounded-full bg-yellow-400 animate-pulse"></div>
+                  <span className="text-xs font-semibold text-white/80 uppercase tracking-wider">
+                    In Progress
+                  </span>
+                </div>
+                <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center">
+                  <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+              </div>
+
+              {/* Content */}
+              <div className="flex-1 flex flex-col justify-center">
+                <h3 className="text-2xl font-bold text-white mb-2">
+                  {project.title}
+                </h3>
+                <p className="text-sm text-white/70 mb-6">
+                  {project.tagline}
+                </p>
+
+                {/* Technologies */}
+                <div className="flex flex-wrap gap-2 mb-4">
+                  {project.technologies.slice(0, 3).map((tech, idx) => (
+                    <span
+                      key={idx}
+                      className="px-3 py-1 bg-white/10 backdrop-blur-sm rounded-full text-xs font-medium text-white"
+                    >
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+
+                {/* Progress indicator */}
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between text-xs text-white/60">
+                    <span>Development Progress</span>
+                    <span>75%</span>
+                  </div>
+                  <div className="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                    <motion.div
+                      className="h-full bg-yellow-400"
+                      initial={{ width: 0 }}
+                      animate={{ width: "75%" }}
+                      transition={{ duration: 1, delay: 0.5 }}
+                    />
+                  </div>
+                </div>
+              </div>
+
+              {/* Hover Effect */}
+              <motion.div
+                initial={{ opacity: 0 }}
+                animate={{ opacity: isHovered ? 1 : 0 }}
+                transition={{ duration: 0.3 }}
+                className="absolute inset-0 bg-gradient-to-t from-gray-900/50 to-transparent pointer-events-none"
+              />
+            </div>
+          </>
+        )}
+      </div>
+    </motion.div>
+  );
+};
+
+function Products() {
+  const projects = [
+    {
+      id: "cimet-software",
+      title: "Cimet Software Solutions",
+      tagline: "Software Solutions That Stand Out.",
+      status: "completed",
+      image: "/image.png",
+      description: "A comprehensive software solution platform",
+      technologies: ["React", "Node.js", "MongoDB"],
+      features: [
+        "Custom software development",
+        "Cloud infrastructure",
+        "AI integration",
+      ],
+    },
+    {
+      id: "healthcare-platform",
+      title: "Healthcare Management System",
+      tagline: "Modern Healthcare Solutions",
+      status: "completed",
+      image: "/image.png",
+      description: "HIPAA-compliant healthcare management platform",
+      technologies: ["React", "Python", "PostgreSQL"],
+      features: [
+        "Patient management",
+        "Appointment scheduling",
+        "Medical records",
+      ],
+    },
+    {
+      id: "ai-automation",
+      title: "AI Automation Suite",
+      tagline: "Intelligent Process Automation",
+      status: "in-progress",
+      description: "AI-powered automation platform for businesses",
+      technologies: ["Python", "TensorFlow", "FastAPI"],
+      features: [
+        "Document processing",
+        "Workflow automation",
+        "Predictive analytics",
+      ],
+    },
+    {
+      id: "fintech-app",
+      title: "FinTech Mobile App",
+      tagline: "Banking Made Simple",
+      status: "completed",
+      image: "/image.png",
+      description: "Modern mobile banking application",
+      technologies: ["React Native", "Node.js", "AWS"],
+      features: [
+        "Real-time transactions",
+        "Budget tracking",
+        "Investment portfolio",
+      ],
+    },
+    {
+      id: "ecommerce-platform",
+      title: "E-Commerce Platform",
+      tagline: "Next-Gen Shopping Experience",
+      status: "in-progress",
+      description: "Scalable e-commerce solution",
+      technologies: ["Next.js", "Stripe", "Redis"],
+      features: [
+        "Multi-vendor support",
+        "Real-time inventory",
+        "AI recommendations",
+      ],
+    },
+    {
+      id: "analytics-dashboard",
+      title: "Analytics Dashboard",
+      tagline: "Data-Driven Insights",
+      status: "completed",
+      image: "/image.png",
+      description: "Real-time business analytics platform",
+      technologies: ["React", "D3.js", "GraphQL"],
+      features: [
+        "Custom visualizations",
+        "Real-time data",
+        "Export capabilities",
+      ],
+    },
+  ];
+
+  // Define layout variants for masonry-like grid
+  const cardVariants = ["large", "default", "default", "default", "wide", "default"];
+
+  return (
+    <div className="min-h-screen bg-gray-50">
+      {/* Navbar */}
+      <nav className="sticky top-0 z-50 border-b border-gray-200 bg-white/80 backdrop-blur-md">
+        <div className="container mx-auto flex items-center justify-between px-4 py-4">
+          <img src="/logo.svg" className="h-8" alt="Logo" />
+
+          <div className="hidden gap-8 font-medium text-gray-700 md:flex">
+            <a href="/" className="transition-colors hover:text-gray-900">
+              Home
+            </a>
+            <a href="/products" className="text-gray-900 transition-colors hover:text-gray-900">
+              Products
+            </a>
+            <a href="/#journey" className="transition-colors hover:text-gray-900">
+              Journey
+            </a>
+            <a href="#" className="transition-colors hover:text-gray-900">
+              About
+            </a>
+            <a href="#" className="transition-colors hover:text-gray-900">
+              Contact
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="">
+        <div className="container mx-auto px-4">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="text-center"
+          >
+            <h1 className="mb-4 text-5xl font-bold text-gray-900 md:text-7xl">
+              Our Projects
+            </h1>
+           </motion.div>
+        </div>
+      </section>
+
+      {/* Projects Masonry Grid */}
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <div className="mb-12">
+            <h2 className="mb-2 text-3xl font-bold text-gray-900">Featured Work</h2>
+            <p className="text-gray-600">
+              Click on any project to view detailed information
+            </p>
+          </div>
+
+          {/* Masonry Grid Layout */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 auto-rows-[300px]">
+            {projects.map((project, index) => (
+              <ProductCard
+                key={project.id}
+                project={project}
+                index={index}
+                variant={cardVariants[index % cardVariants.length]}
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+}
+
+export default Products;
+</file>
+
+<file path="src/pages/ProjectDetail.jsx">
+import { motion } from "framer-motion";
+import { useParams, useNavigate } from "react-router-dom";
+import { ArrowLeft, ExternalLink, Github, Calendar, Users, Code } from "lucide-react";
+
+function ProjectDetail() {
+  const { id } = useParams();
+  const navigate = useNavigate();
+
+  // Sample project data - Replace with actual data fetching
+  const projectsData = {
+    "cimet-software": {
+      id: "cimet-software",
+      title: "Cimet Software Solutions",
+      tagline: "Software Solutions That Stand Out.",
+      status: "completed",
+      image: "/public/image.png",
+      heroImage: "/public/image.png",
+      description:
+        "A comprehensive software solution platform designed to streamline business operations and enhance productivity. Built with modern technologies and scalable architecture.",
+      fullDescription: `This project represents a complete overhaul of traditional software solutions, incorporating cutting-edge technologies and user-centric design principles. The platform serves as a central hub for business operations, integrating various tools and services into a cohesive ecosystem.
+
+The solution was developed over 6 months with a dedicated team of engineers, designers, and product managers. We focused on creating an intuitive interface while maintaining powerful backend capabilities that can scale with growing business needs.`,
+      technologies: ["React", "Node.js", "MongoDB", "AWS", "Docker", "Kubernetes"],
+      features: [
+        "Custom software development tailored to client needs",
+        "Scalable cloud infrastructure with 99.9% uptime",
+        "AI integration for intelligent automation",
+        "Real-time analytics and reporting dashboard",
+        "Secure authentication and authorization",
+        "Comprehensive API documentation",
+      ],
+      timeline: "January 2024 - June 2024",
+      team: "8 Members",
+      client: "Cimet Corporation",
+      liveUrl: "https://www.cimet.rs",
+      githubUrl: "#",
+      results: [
+        "40% increase in operational efficiency",
+        "60% reduction in manual processes",
+        "99.9% system uptime achieved",
+        "Positive feedback from 95% of users",
+      ],
+      challenges: [
+        "Integrating legacy systems with modern architecture",
+        "Ensuring GDPR compliance across all modules",
+        "Optimizing performance for large-scale data processing",
+      ],
+      solutions: [
+        "Developed custom middleware for legacy system integration",
+        "Implemented comprehensive data encryption and audit logging",
+        "Utilized caching strategies and database optimization",
+      ],
+    },
+    "healthcare-platform": {
+      id: "healthcare-platform",
+      title: "Healthcare Management System",
+      tagline: "Modern Healthcare Solutions",
+      status: "completed",
+      image: "/public/image.png",
+      heroImage: "/public/image.png",
+      description:
+        "HIPAA-compliant healthcare management platform that streamlines patient care, appointment scheduling, and medical record management.",
+      fullDescription: `A comprehensive healthcare management system designed to modernize patient care delivery. The platform integrates electronic health records, appointment scheduling, billing, and telemedicine capabilities into a single, user-friendly interface.`,
+      technologies: ["React", "Python", "PostgreSQL", "Redis", "Docker", "HIPAA Compliant"],
+      features: [
+        "Electronic Health Records (EHR) management",
+        "Intelligent appointment scheduling system",
+        "Secure patient portal with real-time updates",
+        "Telemedicine video consultation integration",
+        "Automated billing and insurance claims",
+        "Prescription management and e-prescribing",
+      ],
+      timeline: "March 2024 - August 2024",
+      team: "10 Members",
+      client: "HealthCare Plus",
+      liveUrl: "#",
+      githubUrl: "#",
+      results: [
+        "50% reduction in appointment no-shows",
+        "30% faster patient check-in process",
+        "Improved patient satisfaction scores by 45%",
+        "Reduced administrative overhead by 35%",
+      ],
+      challenges: [
+        "Meeting strict HIPAA compliance requirements",
+        "Integrating with multiple insurance providers",
+        "Ensuring system security and patient data privacy",
+      ],
+      solutions: [
+        "Implemented end-to-end encryption and audit trails",
+        "Developed custom API adapters for insurance systems",
+        "Regular security audits and penetration testing",
+      ],
+    },
+    "ai-automation": {
+      id: "ai-automation",
+      title: "AI Automation Suite",
+      tagline: "Intelligent Process Automation",
+      status: "in-progress",
+      description:
+        "AI-powered automation platform that streamlines business processes using machine learning and natural language processing.",
+      fullDescription: `An innovative automation suite that leverages artificial intelligence to transform manual business processes into intelligent, automated workflows. The platform uses advanced NLP and computer vision to understand and process documents, emails, and other business data.`,
+      technologies: ["Python", "TensorFlow", "FastAPI", "Celery", "PostgreSQL", "Redis"],
+      features: [
+        "Intelligent document processing and extraction",
+        "Automated workflow orchestration",
+        "Predictive analytics and forecasting",
+        "Natural language understanding for emails",
+        "Custom model training interface",
+        "Real-time monitoring and alerts",
+      ],
+      timeline: "September 2024 - Present",
+      team: "6 Members",
+      client: "Enterprise Solutions Inc",
+      liveUrl: "#",
+      githubUrl: "#",
+      results: [
+        "70% reduction in document processing time (achieved so far)",
+        "Accuracy rate of 95% in data extraction",
+        "Currently processing 10,000+ documents daily",
+      ],
+      challenges: [
+        "Training models with limited initial data",
+        "Handling diverse document formats and layouts",
+        "Ensuring real-time processing at scale",
+      ],
+      solutions: [
+        "Implemented transfer learning from pre-trained models",
+        "Developed adaptive layout recognition algorithms",
+        "Optimized infrastructure with load balancing",
+      ],
+    },
+    "fintech-app": {
+      id: "fintech-app",
+      title: "FinTech Mobile App",
+      tagline: "Banking Made Simple",
+      status: "completed",
+      image: "/public/image.png",
+      heroImage: "/public/image.png",
+      description:
+        "Modern mobile banking application with real-time transactions, budget tracking, and investment portfolio management.",
+      fullDescription: `A next-generation mobile banking application that brings the power of modern finance to users' fingertips. Built with security and user experience as top priorities, the app offers comprehensive banking features in an intuitive interface.`,
+      technologies: ["React Native", "Node.js", "AWS", "PostgreSQL", "Redis", "Plaid API"],
+      features: [
+        "Real-time transaction processing and notifications",
+        "AI-powered budget tracking and insights",
+        "Investment portfolio management",
+        "Bill payment and money transfer",
+        "Biometric authentication",
+        "Multi-currency support",
+      ],
+      timeline: "February 2024 - July 2024",
+      team: "9 Members",
+      client: "NextGen Bank",
+      liveUrl: "#",
+      githubUrl: "#",
+      results: [
+        "100,000+ downloads in first month",
+        "4.8-star rating on app stores",
+        "Average session time of 8 minutes",
+        "25% increase in digital transactions",
+      ],
+      challenges: [
+        "Ensuring PCI-DSS compliance",
+        "Optimizing for various device capabilities",
+        "Implementing secure offline functionality",
+      ],
+      solutions: [
+        "Partnered with certified payment processors",
+        "Developed adaptive performance optimization",
+        "Implemented secure local data encryption",
+      ],
+    },
+    "ecommerce-platform": {
+      id: "ecommerce-platform",
+      title: "E-Commerce Platform",
+      tagline: "Next-Gen Shopping Experience",
+      status: "in-progress",
+      description:
+        "Scalable e-commerce solution with multi-vendor support, real-time inventory, and AI-powered product recommendations.",
+      fullDescription: `A modern e-commerce platform designed to handle millions of products and thousands of vendors simultaneously. The platform incorporates AI-driven recommendations and real-time inventory management to provide an exceptional shopping experience.`,
+      technologies: ["Next.js", "Stripe", "Redis", "PostgreSQL", "Elasticsearch", "AWS"],
+      features: [
+        "Multi-vendor marketplace support",
+        "Real-time inventory synchronization",
+        "AI-powered product recommendations",
+        "Advanced search with filters",
+        "Integrated payment processing",
+        "Vendor analytics dashboard",
+      ],
+      timeline: "October 2024 - Present",
+      team: "12 Members",
+      client: "Marketplace Co",
+      liveUrl: "#",
+      githubUrl: "#",
+      results: [
+        "Supporting 500+ vendors (current)",
+        "Processing 5,000+ orders daily",
+        "Average recommendation accuracy of 78%",
+      ],
+      challenges: [
+        "Managing complex multi-vendor logistics",
+        "Scaling search functionality",
+        "Coordinating payment splits among vendors",
+      ],
+      solutions: [
+        "Implemented event-driven architecture",
+        "Integrated Elasticsearch for fast search",
+        "Developed custom payment orchestration layer",
+      ],
+    },
+    "analytics-dashboard": {
+      id: "analytics-dashboard",
+      title: "Analytics Dashboard",
+      tagline: "Data-Driven Insights",
+      status: "completed",
+      image: "/public/image.png",
+      heroImage: "/public/image.png",
+      description:
+        "Real-time business analytics platform with custom visualizations and comprehensive reporting capabilities.",
+      fullDescription: `An enterprise-grade analytics dashboard that transforms raw business data into actionable insights. The platform features customizable visualizations, real-time data processing, and automated report generation.`,
+      technologies: ["React", "D3.js", "GraphQL", "Python", "TimescaleDB", "Kafka"],
+      features: [
+        "Custom data visualization builder",
+        "Real-time data streaming and updates",
+        "Automated report scheduling",
+        "Advanced filtering and drill-down",
+        "Export to multiple formats",
+        "Collaborative dashboards",
+      ],
+      timeline: "April 2024 - September 2024",
+      team: "7 Members",
+      client: "DataCorp Analytics",
+      liveUrl: "#",
+      githubUrl: "#",
+      results: [
+        "Processing 1M+ data points per second",
+        "Reduced report generation time by 80%",
+        "Improved decision-making speed by 60%",
+        "Achieved sub-second dashboard load times",
+      ],
+      challenges: [
+        "Handling large-scale real-time data",
+        "Creating performant custom visualizations",
+        "Ensuring data accuracy across sources",
+      ],
+      solutions: [
+        "Implemented data aggregation pipelines",
+        "Optimized rendering with virtual scrolling",
+        "Developed data validation and reconciliation",
+      ],
+    },
+  };
+
+  const project = projectsData[id];
+
+  if (!project) {
+    return (
+      <div className="flex min-h-screen items-center justify-center">
+        <div className="text-center">
+          <h1 className="mb-4 text-4xl font-bold text-gray-900">Project Not Found</h1>
+          <button
+            onClick={() => navigate("/products")}
+            className="text-blue-600 hover:underline"
+          >
+            Back to Products
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen bg-white">
+      {/* Navbar */}
+      <nav className="sticky top-0 z-50 border-b border-gray-200 bg-white/80 backdrop-blur-md">
+        <div className="container mx-auto flex items-center justify-between px-4 py-4">
+          <img src="/logo.svg" className="h-8" alt="Logo" />
+
+          <div className="hidden gap-8 font-medium text-gray-700 md:flex">
+            <a href="/" className="transition-colors hover:text-gray-900">
+              Home
+            </a>
+            <a href="/products" className="transition-colors hover:text-gray-900">
+              Products
+            </a>
+            <a href="/#journey" className="transition-colors hover:text-gray-900">
+              Journey
+            </a>
+            <a href="#" className="transition-colors hover:text-gray-900">
+              About
+            </a>
+            <a href="#" className="transition-colors hover:text-gray-900">
+              Contact
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      {/* Back Button */}
+      <div className="container mx-auto px-4 py-6">
+        <button
+          onClick={() => navigate("/products")}
+          className="flex items-center gap-2 text-gray-600 transition-colors hover:text-gray-900"
+        >
+          <ArrowLeft className="h-5 w-5" />
+          Back to Projects
+        </button>
+      </div>
+
+      {/* Hero Section */}
+      <section className="border-b border-gray-100 bg-gradient-to-b from-white to-gray-50 pb-20">
+        <div className="container mx-auto px-4">
+          <div className="grid items-center gap-12 lg:grid-cols-2">
+            {/* Left: Project Info */}
+            <motion.div
+              initial={{ opacity: 0, x: -20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6 }}
+            >
+              <div className="mb-4 flex items-center gap-3">
+                <span
+                  className={`rounded-full px-4 py-1 text-sm font-semibold ${
+                    project.status === "completed"
+                      ? "bg-green-100 text-green-700"
+                      : "bg-yellow-100 text-yellow-700"
+                  }`}
+                >
+                  {project.status === "completed" ? "✓ Completed" : "⏳ In Progress"}
+                </span>
+              </div>
+
+              <h1 className="mb-4 text-5xl font-bold text-gray-900">{project.title}</h1>
+              <p className="mb-6 text-xl text-gray-600">{project.tagline}</p>
+              <p className="mb-8 text-lg leading-relaxed text-gray-700">
+                {project.description}
+              </p>
+
+              {/* Quick Stats */}
+              <div className="mb-8 grid grid-cols-3 gap-4">
+                <div className="rounded-lg bg-white p-4 shadow-sm">
+                  <Calendar className="mb-2 h-6 w-6 text-blue-600" />
+                  <div className="text-sm text-gray-600">Timeline</div>
+                  <div className="font-semibold text-gray-900">{project.timeline}</div>
+                </div>
+                <div className="rounded-lg bg-white p-4 shadow-sm">
+                  <Users className="mb-2 h-6 w-6 text-blue-600" />
+                  <div className="text-sm text-gray-600">Team Size</div>
+                  <div className="font-semibold text-gray-900">{project.team}</div>
+                </div>
+                <div className="rounded-lg bg-white p-4 shadow-sm">
+                  <Code className="mb-2 h-6 w-6 text-blue-600" />
+                  <div className="text-sm text-gray-600">Client</div>
+                  <div className="font-semibold text-gray-900">{project.client}</div>
+                </div>
+              </div>
+
+              {/* Action Buttons */}
+              <div className="flex flex-wrap gap-4">
+                {project.liveUrl !== "#" && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white transition-all hover:bg-blue-700 hover:shadow-lg"
+                  >
+                    <ExternalLink className="h-5 w-5" />
+                    View Live Project
+                  </a>
+                )}
+                {project.githubUrl !== "#" && (
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 rounded-lg border-2 border-gray-300 px-6 py-3 font-semibold text-gray-700 transition-all hover:border-gray-400 hover:bg-gray-50"
+                  >
+                    <Github className="h-5 w-5" />
+                    View on GitHub
+                  </a>
+                )}
+              </div>
+            </motion.div>
+
+            {/* Right: Project Image */}
+            <motion.div
+              initial={{ opacity: 0, x: 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="relative"
+            >
+              <div
+                className={`overflow-hidden rounded-2xl shadow-2xl ${
+                  project.status === "completed"
+                    ? "bg-gradient-to-br from-blue-600 to-blue-700"
+                    : "bg-gradient-to-br from-gray-800 to-gray-900"
+                }`}
+              >
+                {project.heroImage ? (
+                  <img
+                    src={project.heroImage}
+                    alt={project.title}
+                    className="h-full w-full object-cover"
+                  />
+                ) : (
+                  <div className="flex aspect-video items-center justify-center p-12 text-white">
+                    <div className="text-center">
+                      <h3 className="text-3xl font-bold">{project.title}</h3>
+                      <p className="mt-2 text-white/80">{project.tagline}</p>
+                    </div>
+                  </div>
+                )}
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Full Description */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="mx-auto max-w-4xl">
+            <h2 className="mb-6 text-3xl font-bold text-gray-900">Project Overview</h2>
+            <div className="prose prose-lg max-w-none text-gray-700">
+              {project.fullDescription.split("\n\n").map((paragraph, index) => (
+                <p key={index} className="mb-4">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Technologies */}
+      <section className="border-y border-gray-200 bg-gray-50 py-20">
+        <div className="container mx-auto px-4">
+          <div className="mx-auto max-w-4xl">
+            <h2 className="mb-8 text-3xl font-bold text-gray-900">
+              Technologies Used
+            </h2>
+            <div className="flex flex-wrap gap-3">
+              {project.technologies.map((tech, index) => (
+                <motion.span
+                  key={index}
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  whileInView={{ opacity: 1, scale: 1 }}
+                  transition={{ duration: 0.3, delay: index * 0.05 }}
+                  viewport={{ once: true }}
+                  className="rounded-full bg-white px-6 py-3 font-semibold text-gray-800 shadow-sm"
+                >
+                  {tech}
+                </motion.span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Features */}
+      <section className="py-20">
+        <div className="container mx-auto px-4">
+          <div className="mx-auto max-w-4xl">
+            <h2 className="mb-8 text-3xl font-bold text-gray-900">Key Features</h2>
+            <div className="grid gap-4 md:grid-cols-2">
+              {project.features.map((feature, index) => (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.4, delay: index * 0.1 }}
+                  viewport={{ once: true }}
+                  className="flex items-start gap-3 rounded-lg bg-gray-50 p-4"
+                >
+                  <div className="mt-1 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-blue-600 text-white">
+                    ✓
+                  </div>
+                  <p className="text-gray-800">{feature}</p>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Results */}
+      {project.results && (
+        <section className="border-y border-gray-200 bg-gradient-to-b from-blue-50 to-white py-20">
+          <div className="container mx-auto px-4">
+            <div className="mx-auto max-w-4xl">
+              <h2 className="mb-8 text-3xl font-bold text-gray-900">Results & Impact</h2>
+              <div className="grid gap-6 md:grid-cols-2">
+                {project.results.map((result, index) => (
+                  <motion.div
+                    key={index}
+                    initial={{ opacity: 0, scale: 0.9 }}
+                    whileInView={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 0.4, delay: index * 0.1 }}
+                    viewport={{ once: true }}
+                    className="rounded-lg bg-white p-6 shadow-md"
+                  >
+                    <div className="mb-2 text-4xl">📈</div>
+                    <p className="text-lg font-semibold text-gray-900">{result}</p>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Challenges & Solutions */}
+      {project.challenges && project.solutions && (
+        <section className="py-20">
+          <div className="container mx-auto px-4">
+            <div className="mx-auto max-w-4xl">
+              <div className="grid gap-12 lg:grid-cols-2">
+                {/* Challenges */}
+                <div>
+                  <h2 className="mb-6 text-3xl font-bold text-gray-900">Challenges</h2>
+                  <div className="space-y-4">
+                    {project.challenges.map((challenge, index) => (
+                      <div key={index} className="flex items-start gap-3">
+                        <div className="mt-1 text-red-500">⚠</div>
+                        <p className="text-gray-700">{challenge}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Solutions */}
+                <div>
+                  <h2 className="mb-6 text-3xl font-bold text-gray-900">Solutions</h2>
+                  <div className="space-y-4">
+                    {project.solutions.map((solution, index) => (
+                      <div key={index} className="flex items-start gap-3">
+                        <div className="mt-1 text-green-500">✓</div>
+                        <p className="text-gray-700">{solution}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
+
+    </div>
+  );
+}
+
+export default ProjectDetail;
+</file>
+
+<file path="src/App.jsx">
+import { Routes, Route } from 'react-router-dom';
+import LandingPage from './pages/LandingPage.jsx';
+import Products from './pages/Products.jsx';
+import ProjectDetail from './pages/ProjectDetail.jsx';
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<LandingPage />} />
+      <Route path="/products" element={<Products />} />
+      <Route path="/project/:id" element={<ProjectDetail />} />
+    </Routes>
+  );
+}
+
+export default App;
+</file>
+
+<file path="src/index.css">
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+</file>
+
+<file path="src/main.jsx">
+import ReactDOM from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
+import App from "./App.jsx";
+import "./index.css";
+ReactDOM.createRoot(document.getElementById("root")).render(
+  <BrowserRouter>
+    <App />
+  </BrowserRouter>
+);
+</file>
+
+<file path=".gitignore">
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+</file>
+
+<file path="eslint.config.js">
+import js from '@eslint/js'
+import globals from 'globals'
+import reactHooks from 'eslint-plugin-react-hooks'
+import reactRefresh from 'eslint-plugin-react-refresh'
+import { defineConfig, globalIgnores } from 'eslint/config'
+
+export default defineConfig([
+  globalIgnores(['dist']),
+  {
+    files: ['**/*.{js,jsx}'],
+    extends: [
+      js.configs.recommended,
+      reactHooks.configs['recommended-latest'],
+      reactRefresh.configs.vite,
+    ],
+    languageOptions: {
+      ecmaVersion: 2020,
+      globals: globals.browser,
+      parserOptions: {
+        ecmaVersion: 'latest',
+        ecmaFeatures: { jsx: true },
+        sourceType: 'module',
+      },
+    },
+    rules: {
+      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+    },
+  },
+])
+</file>
+
+<file path="index.html">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <title>GetMax Healthcare</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+</file>
+
+<file path="package.json">
+{
+  "name": "frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@hookform/resolvers": "^3.3.4",
+    "@lottiefiles/dotlottie-react": "^0.17.8",
+    "@mui/icons-material": "^7.3.5",
+    "@mui/material": "^7.3.5",
+    "@radix-ui/react-icons": "^1.3.2",
+    "@radix-ui/react-navigation-menu": "^1.2.14",
+    "@radix-ui/react-slot": "^1.2.4",
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "@studio-freight/lenis": "^1.0.42",
+    "@tanstack/react-query": "^5.90.6",
+    "axios": "^1.6.5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.309.0",
+    "ogl": "^1.0.11",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.49.3",
+    "react-hot-toast": "^2.6.0",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^6.30.2",
+    "recharts": "^2.15.4",
+    "socket.io-client": "^4.8.1",
+    "tailwind-merge": "^3.4.0",
+    "three": "^0.181.2",
+    "zod": "^3.22.4",
+    "zustand": "^4.4.7"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.47",
+    "@types/react-dom": "^18.2.18",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.33",
+    "tailwindcss": "^3.4.1",
+    "vite": "^5.0.11"
+  }
+}
+</file>
+
+<file path="postcss.config.js">
+export default {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+</file>
+
+<file path="README.md">
+# React + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+</file>
+
+<file path="tailwind.config.js">
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#eef2ff',
+          100: '#e0e7ff',
+          200: '#c7d2fe',
+          300: '#a5b4fc',
+          400: '#818cf8',
+          500: '#6366f1',
+          600: '#4f46e5',
+          700: '#4338ca',
+          800: '#3730a3',
+          900: '#312e81',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+}
+</file>
+
+<file path="vercel.json">
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/" }
+  ]
+}
+</file>
+
+<file path="vite.config.js">
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import path from 'path'
+
+// https://vitejs.dev/config/
+export default defineConfig({
+  plugins: [react()],
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, './src'),
+    },
+  },
+  server: {
+    port: 5173,
+    proxy: {
+      '/api': {
+        target: 'http://localhost:5001',
+        changeOrigin: true,
+      },
+    },
+  },
+})
+</file>
+
+</files>
